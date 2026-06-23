@@ -31,7 +31,7 @@ The project follows a **Clean MVC (Model-View-Controller)** architecture with a 
 1. **Clone the project**
 2. **Compile and Run**:
    ```bash
-   mvn clean javafx:run
+   mvn compile exec:java "-Dexec.mainClass=com.example.App"
    ```
 
 ## 🎨 Styling
